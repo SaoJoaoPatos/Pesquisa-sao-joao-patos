@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pesquisa São João de Patos</title>
+<meta name="claude:search" content="Formulário de pesquisa de opinião e mercado sobre o São João de Patos 2026, em etapas, pensado para celular. A pessoa avalia a festa, os espaços, as atrações, os gastos, o turismo e as marcas, e diz o que espera para 2027. Visual junino com bandeirinhas coloridas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1424);--ink:light-dark(#1b1a22,#ece9e2);--mut:light-dark(#5f5d68,#a9a6b3);--line:light-dark(#e4e1ea,#2a3048);--sky:#1f2f7a;--sky2:#2b3f9e;--fire:#e8590c;--sun:#f6c026;--card:light-dark(#f6f5f9,#171d33);--chip:light-dark(#fff,#1d2440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(180deg,var(--sky),var(--sky2));color:#fff;padding:0 16px 22px;position:relative}
+header svg{display:block;width:100%;height:56px}
+header .in,main{max-width:720px;margin:0 auto}
+h1{font:800 clamp(30px,7vw,44px)/1.05 "Baloo 2",system-ui,sans-serif;margin:6px 0 6px}
+header p{margin:0;opacity:.9}
+.bar{height:8px;background:rgba(255,255,255,.2);border-radius:8px;margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sun);width:0;transition:width .3s}
+.step{font-size:14px;margin-top:6px;opacity:.85}
+main{padding:20px 16px 120px}
+h2{font:800 28px/1.1 "Baloo 2",system-ui,sans-serif;margin:4px 0 8px;color:light-dark(var(--sky),#9fb0ff)}
+h3{font:700 19px/1.2 "Baloo 2",system-ui,sans-serif;margin:18px 0 6px}
+.intro{color:var(--mut);margin:0 0 14px}
+.q{margin:0 0 22px}
+.qt{font-weight:600;margin-bottom:8px}
+.req{color:var(--fire)}
+.opt{color:var(--mut);font-weight:400;font-size:14px}
+.note{color:var(--mut);font-size:14px;margin:-2px 0 8px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;color:inherit;cursor:pointer}
+.c{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);background:var(--chip);border-radius:22px;text-align:left}
+.c[aria-pressed=true]{background:var(--fire);border-color:var(--fire);color:#fff}
+.sc{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px}
+.sc .c{padding:0;min-height:40px;border-radius:8px;text-align:center;font-weight:600}
+.sc .nu{grid-column:span 11;min-height:36px;font-weight:400;font-size:14px}
+.sc.nonu .nu{display:none}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:3px}
+.grid{background:var(--card);border-radius:14px;padding:6px 14px 10px;margin:0 0 18px}
+.row{padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row .qt{font-weight:600;font-size:15px}
+.want{margin-top:8px;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--chip);color:var(--ink)}
+textarea{min-height:90px}
+input:focus,select:focus,textarea:focus,.c:focus-visible,.nav button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.two{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px}
+.err{color:#c92a2a;font-size:14px;margin-top:6px}
+.lgpd{display:flex;gap:12px;align-items:flex-start;background:var(--card);padding:14px;border-radius:12px}
+.lgpd input{width:24px;height:24px;flex:none;margin-top:2px}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.nav div{max-width:720px;margin:0 auto;display:flex;gap:10px}
+.nav button{min-height:50px;border-radius:12px;border:0;font-weight:600;padding:0 18px}
+#back{background:var(--card)}
+#next{flex:1;background:var(--fire);color:#fff;font-size:17px}
+.done{text-align:center;padding:30px 0}
+.done h2{font-size:34px}
+details{margin-top:24px;background:var(--card);border-radius:12px;padding:12px}
+pre{overflow-x:auto;font-size:12px;white-space:pre-wrap}
+.test{background:light-dark(#fff4d6,#3a3010);color:var(--ink);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:16px}
+@media(max-width:400px){.sc{gap:3px}.sc .c{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 720 56" preserveAspectRatio="none" aria-hidden="true" id="flags"></svg>
+<div class="in"><h1>São João de Patos</h1><p>Pesquisa de opinião: como foi 2026 e o que você quer para 2027.</p>
+<div class="bar"><i id="pb"></i></div><div class="step" id="st"></div></div></header>
+<main id="m"><p>Carregando…</p></main>
+<nav class="nav"><div><button id="back" type="button">Voltar</button><button id="next" type="button">Começar</button></div></nav>
+<script>
+{
+// Endereço do App da Web do Google Apps Script. Vazio = usa o banco do Claude (versão de teste).
+const ENDPOINT="";
+const FX=["Não gastei","Até R$ 50","R$ 51–100","R$ 101–200","R$ 201–500","R$ 501–1.000","Mais de R$ 1.000"];
+const UF=["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO","Fora do Brasil"];
+const COM=["Estrutura geral","Decoração / cenografia","Ativações de marcas","Banheiros (quantidade e limpeza)","Nível de som (volume)","Visão do palco e telões","Segurança","Conforto / lotação","Limpeza do espaço","Iluminação","Entrada e filas","Atendimento da equipe","Bares e comida (variedade)","Acessibilidade (PcD, idosos)"];
+const AREAS={"Front Stage":["Custo-benefício do ingresso","Processo de compra do ingresso"],"Camarote":["Custo-benefício do ingresso","Processo de compra do ingresso","Atendimento dos garçons e do bar"],"Área pública":["Atendimento médico / postos de saúde"]};
+const NOITES=[["20 de junho",["Vanessa Souto","Rafael Dono","Menos É Mais","Felipe Amorim","Simone Mendes"]],["21 de junho",["Gustavinho","Sanara Show","Nattan","WS","Núzio"]],["22 de junho",["Hudson Show","Forró Nosso Jeito","Dominguinho","Iguinho e Lulinha","Raynel Guedes","Léo Foguete"]],["23 de junho",["Italo Lacerda","Markito","Gustavo Lima","Calcinha Preta","Mari Fernandez"]]];
+const MARCAS=["iFood","Claro","Energisa","STTRANS","Procon Patos","Kuat","Azul","EMS","Caixa Econômica Federal","Ballantine’s","Banco do Nordeste","Mioche","Megapharma","Ignet","Sercosi"];
+const ORG=["Governo da Paraíba","Secretaria de Estado da Cultura da Paraíba","Prefeitura de Patos","Ministério do Turismo","Governo do Brasil"];
+const NONE=["Nenhum","Não lembro de nenhuma","Não lembro de nenhum","Não fui a outro"];
+const foi=a=>a.foi2026==="Sim", nao=a=>a.foi2026==="Não";
+const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase();
+const morador=a=>a.uf==="PB"&&norm(a.cidade)==="patos";
+
+const STEPS=[
+{t:"Antes de começar",intro:"Leva cerca de 10 minutos. Suas respostas ajudam a fazer um São João de Patos ainda melhor em 2027.",qs:[{id:"lgpd",type:"lgpd",req:1}]},
+{t:"Sobre você",intro:"Só o celular é obrigatório. Os outros dados são opcionais.",qs:[
+ {id:"nome",t:"Nome completo",type:"text"},
+ {id:"cpf",t:"CPF",type:"text",mode:"numeric",ph:"000.000.000-00",check:"cpf"},
+ {id:"cel",t:"Celular / WhatsApp com DDD",type:"text",mode:"tel",ph:"(83) 90000-0000",req:1,check:"cel",note:"Usamos o número para garantir uma resposta por pessoa."},
+ {id:"email",t:"E-mail",type:"text",mode:"email",check:"email"},
+ {id:"idade",t:"Faixa etária",type:"single",opts:["Menos de 18","18 a 24","25 a 34","35 a 44","45 a 59","60 ou mais"]},
+ {id:"genero",t:"Gênero",type:"single",opts:["Homem","Mulher","Transgênero","Outro","Prefiro não responder"]},
+ {id:"uf",t:"Onde você mora?",type:"place"},
+ {id:"renda",t:"Renda familiar mensal",type:"single",opts:["Até 1 salário mínimo","1 a 2 salários","2 a 5 salários","5 a 10 salários","Mais de 10 salários","Prefiro não informar"]},
+ {id:"foi2026",t:"Você foi ao São João de Patos 2026?",type:"single",opts:["Sim","Não"],req:1},
+ {id:"vezes",t:"Quantas vezes você já tinha ido antes de 2026?",type:"single",opts:["2026 foi minha primeira vez","1 a 2 edições","3 a 5","Mais de 5","Vou todo ano"],req:1,show:foi},
+ {id:"porque",t:"Por que você não foi em 2026?",type:"multi",opts:["Trabalho / compromisso","Questão financeira","Não gostei das atrações","Distância / transporte","Segurança","Não fiquei sabendo","Outro"],req:1,show:nao},
+ {id:"vai2027n",t:"Pretende ir em 2027?",type:"single",opts:["Com certeza","Talvez","Não"],req:1,show:nao}
+]},
+{t:"Avaliação geral",show:foi,qs:[
+ {id:"nota",t:"Que nota você dá para o São João de Patos 2026?",type:"scale",req:1},
+ {id:"expect",t:"Sobre sua expectativa em relação ao São João de Patos 2026:",type:"single",opts:["Superou","Atendeu plenamente","Atendeu em partes","Não satisfez","Indiferente"],req:1},
+ {id:"nps",t:"De 0 a 10, quanto você recomendaria o São João de Patos a um amigo?",type:"scale",req:1},
+ {id:"noites",t:"Quantas noites você foi?",type:"single",opts:["1","2","3","4","5"],req:1},
+ {id:"areas",t:"Onde você curtiu a festa? Pode marcar mais de um.",type:"multi",opts:Object.keys(AREAS),req:1}
+]},
+{t:"Os espaços da festa",show:a=>foi(a)&&(a.areas||[]).length,intro:"De 0 (muito insatisfeito) a 10 (muito satisfeito). Toque em “Não usei” se não se aplica.",qs:[{id:"sat",type:"areas"}]},
+{t:"Sobre a festa",show:foi,qs:[
+ {id:"festa",t:"De 0 a 10, como você avalia:",type:"grid",items:["Entrada e revista","Sinalização","Segurança","Acesso e estacionamento","Transporte até a festa","Horários dos shows e atrasos","Saída e dispersão"]},
+ {id:"obsfesta",t:"Observações gerais sobre a festa",type:"area"}
+]},
+{t:"Atrações",show:foi,intro:"Toque em “Não vi” ou dê a nota do show. Se gostou, marque “Quero em 2027”.",qs:[
+ {id:"shows",type:"shows"},
+ {id:"artista27",t:"Qual artista você chamaria para o São João de Patos 2027?",type:"text"},
+ {id:"obsshows",t:"Comentários sobre as atrações",type:"area"}
+]},
+{t:"Comportamento e gastos",show:foi,qs:[
+ {id:"comquem",t:"Com quem você foi à festa?",type:"multi",opts:["Sozinho(a)","Com amigos","Com a família","Com namorado(a) / cônjuge","Em excursão / grupo organizado"],req:1},
+ {id:"grupo",t:"Quantas pessoas estavam no seu grupo, contando você?",type:"single",opts:["1","2","3 a 5","6 a 10","Mais de 10"],req:1},
+ {id:"chegada",t:"A que horas você costumava chegar?",type:"single",opts:["Antes das 20h","20h–22h","22h–0h","Depois de 0h"],req:1},
+ {id:"saida",t:"E a que horas costumava sair?",type:"single",opts:["Antes de 0h","0h–2h","2h–4h","Depois das 4h"],req:1},
+ {id:"compras",t:"Para o São João, você comprou ou contratou algum destes?",type:"multi",opts:["Roupa nova / look junino","Calçados (bota, sandália, tênis)","Chapéu e acessórios","Óculos / bijuterias","Cabeleireiro / barbearia","Manicure / pedicure","Maquiagem / sobrancelha / cílios","Perfume / cosméticos","Ingresso Front Stage","Ingresso Camarote","Nenhum"],req:1},
+ {id:"ondecomprou",t:"Onde comprou a maior parte disso?",type:"multi",opts:["Comércio de Patos","Em outra cidade","Pela internet"],req:1,show:a=>(a.compras||[]).some(x=>x!=="Nenhum")},
+ {id:"transp",t:"Como você ia e voltava da festa?",type:"multi",opts:["A pé","Carro próprio","Moto própria","Aplicativo (Uber, 99, inDrive)","Mototáxi","Táxi","Ônibus / van","Carona"],req:1},
+ {id:"gastos",t:"Em média, quanto você gastou por noite com:",type:"fx",items:["Bebidas dentro da festa","Comida dentro da festa","Bebida e comida antes/depois (esquenta, bares)","Transporte (app, mototáxi, estacionamento, combustível)"]},
+ {id:"ondebebe",t:"Onde você mais comprou bebida e comida?",type:"multi",opts:["Bares oficiais da festa","Ambulantes","Trouxe de casa / esquenta","Bares e restaurantes fora da festa"],req:1},
+ {id:"consumo",t:"O que você mais consumiu?",type:"multi",opts:["Cerveja","Destilados / drinks","Refrigerante / água","Comidas típicas","Lanches / espetinho"],req:1},
+ {id:"pagto",t:"Forma de pagamento que mais usou",type:"single",opts:["Pix","Cartão de crédito","Cartão de débito","Dinheiro"],req:1},
+ {id:"outros",t:"Durante o São João, você também gastou com:",type:"multi",opts:["Restaurantes e bares fora da festa","Supermercado","Farmácia","Combustível","Artesanato / lembranças","Lojas do comércio","Nenhum"],req:1},
+ {id:"renda_festa",t:"Você trabalhou ou ganhou dinheiro com a festa?",type:"single",opts:["Não","Sim, como ambulante / vendedor","Sim, como staff / segurança / produção","Sim, com serviços (beleza, transporte, aluguel)","Sim, outro"],req:1}
+]},
+{t:"Turismo",show:foi,qs:[
+ {id:"motivo",t:"Qual foi o principal motivo da sua vinda a Patos?",type:"single",opts:["O São João","Visitar família / amigos","Trabalho","Outro"],req:1,show:a=>!morador(a)},
+ {id:"semsj",t:"Se não houvesse o São João, você teria vindo a Patos nesse período?",type:"single",opts:["Sim","Não","Talvez"],req:1,show:a=>!morador(a)},
+ {id:"chegou",t:"Como você chegou a Patos?",type:"single",opts:["Carro próprio","Ônibus de linha","Excursão","Van / transporte alternativo","Avião + carro/ônibus","Carona"],req:1,show:a=>!morador(a)},
+ {id:"dias",t:"Quantos dias ficou na cidade?",type:"single",opts:["Só o dia / não dormi","1 a 2","3 a 4","5 ou mais"],req:1,show:a=>!morador(a)},
+ {id:"hosp",t:"Onde ficou hospedado?",type:"single",opts:["Hotel","Pousada","Airbnb / casa de temporada","Casa de parentes ou amigos","Camping / ônibus de excursão","Não pernoitei"],req:1,show:a=>!morador(a)},
+ {id:"antec",t:"Com quanta antecedência planejou a viagem?",type:"single",opts:["Menos de 1 semana","1 a 4 semanas","1 a 3 meses","Mais de 3 meses"],req:1,show:a=>!morador(a)},
+ {id:"visitou",t:"Visitou outros lugares de Patos ou da região?",type:"multi",opts:["Cruz da Menina","Centro e comércio","Restaurantes de comida regional","Cidades vizinhas","Nenhum","Outro"],req:1,show:a=>!morador(a)},
+ {id:"cidade_av",t:"De 0 a 10, como você avalia Patos como cidade anfitriã:",type:"grid",nu:1,items:["Receptividade das pessoas","Hospedagem (oferta e qualidade)","Restaurantes e bares","Preços na cidade","Segurança na cidade","Limpeza das ruas","Trânsito"]},
+ {id:"outrossj",t:"Em 2026 você foi a outros São Joões?",type:"multi",opts:["Campina Grande","Caruaru","Mossoró","Sousa","Cajazeiras","Maceió","Natal","Outro","Não fui a outro"],req:1},
+ {id:"compsj",t:"Comparado a esses, o São João de Patos foi:",type:"single",opts:["Melhor","Igual","Pior"],req:1,show:a=>(a.outrossj||[]).some(x=>x!=="Não fui a outro")},
+ {id:"soube",t:"Como ficou sabendo da programação de 2026?",type:"multi",opts:["Instagram","TikTok","WhatsApp","YouTube","TV","Rádio","Amigos / família","Outdoor / carro de som","Sites de notícia"],req:1}
+]},
+{t:"Marcas",show:foi,intro:"Responda de memória, antes de ver a lista.",qs:[
+ {id:"marcas_esp",t:"De quais marcas você lembra no São João de Patos 2026?",type:"area"}
+]},
+{t:"Marcas e comunicação",show:foi,qs:[
+ {id:"marcas",t:"Destas marcas, quais você lembra de ter visto na festa?",type:"multi",opts:"MARCAS",req:1},
+ {id:"orgaos",t:"E destes órgãos públicos e instituições?",type:"multi",opts:ORG.concat("Não lembro de nenhum"),req:1},
+ {id:"ativ",t:"Você participou de alguma ativação de marca (estande, brinde, foto, experiência)?",type:"single",opts:["Sim","Não"],req:1},
+ {id:"ativ_qual",t:"Qual?",type:"text",show:a=>a.ativ==="Sim"},
+ {id:"opmarca",t:"Depois da festa, sua opinião sobre as marcas patrocinadoras ficou:",type:"single",opts:["Mais positiva","Igual","Mais negativa"],req:1},
+ {id:"usou",t:"Você comprou ou passou a usar algum produto de marca que viu na festa?",type:"single",opts:["Sim","Não"],req:1},
+ {id:"slogan_lembra",t:"Você lembra do slogan do São João de Patos 2026?",type:"single",opts:["Sim","Não"],req:1},
+ {id:"slogan_qual",t:"Qual era?",type:"text",show:a=>a.slogan_lembra==="Sim"},
+ {id:"slogan_nota",t:"De 0 a 10, quanto você gosta do slogan “São João de Patos, a gente faz, o mundo vem”?",type:"scale",req:1},
+ {id:"segue",t:"Você segue as redes oficiais do São João de Patos?",type:"single",opts:["Sim","Não"],req:1}
+]},
+{t:"São João de Patos 2027",show:foi,qs:[
+ {id:"voltar",t:"Sobre suas intenções de voltar:",type:"single",opts:["Com certeza volto","Volto e chamo amigos para vir","Não volto","Ainda tenho dúvidas"],req:1},
+ {id:"noites27",t:"Quantas noites pretende ir?",type:"single",opts:["1","2","3","4","5"],req:1,show:a=>a.voltar!=="Não volto"},
+ {id:"gasto27",t:"Em 2027 você pretende gastar:",type:"single",opts:["Mais que em 2026","O mesmo","Menos"],req:1,show:a=>a.voltar!=="Não volto"},
+ {id:"onde27",t:"Onde pretende curtir em 2027?",type:"multi",opts:["Área pública","Front Stage","Camarote","Ainda não sei"],req:1,show:a=>a.voltar!=="Não volto"},
+ {id:"melhorar",t:"O que mais precisa melhorar? Escolha até 3.",type:"multi",max:3,opts:["Segurança","Banheiros","Entrada e filas","Som","Trânsito e estacionamento","Transporte","Preços","Limpeza","Atrações","Acessibilidade","Sinalização","Horário dos shows"],req:1},
+ {id:"novidades",t:"Que novidades você gostaria de ver?",type:"multi",opts:["Mais forró pé de serra","Palco alternativo / regional","Área kids / família","Praça de alimentação regional","Feira de artesanato","Quadrilhas juninas","Mais dias de festa","Ponto de apoio para turistas"]},
+ {id:"estilos",t:"Que estilos musicais você quer ouvir em 2027?",type:"multi",opts:["Forró pé de serra","Forró / piseiro","Sertanejo","Pagode","Brega / swingueira","Axé","Outro"],req:1},
+ {id:"ideias",t:"Ideias e sugestões para o São João de Patos 2027",type:"area"},
+ {id:"optin",t:"Quer receber novidades do São João de Patos por WhatsApp ou e-mail?",type:"single",opts:["Sim","Não"],req:1}
+]}
+];
+
+const h=self.claude?.hot;
+let S={i:-1,a:{},done:null,order:null};
+const $=id=>document.getElementById(id), M=$("m");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const key=(...p)=>p.join("|");
+function shuffle(x){x=x.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x}
+const vis=st=>!st.show||st.show(S.a);
+const qvis=q=>!q.show||q.show(S.a);
+const steps=()=>STEPS.filter(vis);
+
+function cpfOk(v){v=(v||"").replace(/\D/g,"");if(v.length!==11||/^(\d)\1+$/.test(v))return false;for(let t=9;t<11;t++){let s=0;for(let i=0;i<t;i++)s+=+v[i]*(t+1-i);if(((s*10)%11)%10!==+v[t])return false}return true}
+const celOk=v=>/^\d{10,11}$/.test((v||"").replace(/\D/g,""));
+const emailOk=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v||"");
+
+function chips(id,opts,sel,multi){return '<div class="ch">'+opts.map(o=>`<button type="button" class="c" data-q="${esc(id)}" data-v="${esc(o)}" data-m="${multi?1:0}" aria-pressed="${multi?(sel||[]).includes(o):sel===o}">${esc(o)}</button>`).join("")+'</div>'}
+function scale(id,sel,nu){let s=`<div class="sc${nu?"":" nonu"}">`;for(let i=0;i<=10;i++)s+=`<button type="button" class="c" data-q="${esc(id)}" data-v="${i}" aria-pressed="${sel===String(i)}">${i}</button>`;s+=`<button type="button" class="c nu" data-q="${esc(id)}" data-v="${nu||"Não usei"}" aria-pressed="${sel===(nu||"Não usei")}">${esc(nu||"Não usei")}</button></div>`;return s}
+const head=(q)=>`<div class="qt">${esc(q.t)} ${q.req?'<span class="req">*</span>':'<span class="opt">(opcional)</span>'}</div>`+(q.note?`<div class="note">${esc(q.note)}</div>`:"");
+
+function renderQ(q){
+ const a=S.a,v=a[q.id];
+ switch(q.type){
+ case"lgpd":return `<label class="lgpd"><input type="checkbox" id="lgpd" ${a.lgpd?"checked":""}><span>Autorizo o uso dos meus dados para esta pesquisa, conforme a Lei Geral de Proteção de Dados (LGPD). Os dados são usados só de forma agrupada, para planejar o São João de Patos. <span class="req">*</span></span></label>`;
+ case"text":return `<div class="q">${head(q)}<input id="f_${q.id}" data-t="${q.id}" inputmode="${q.mode||"text"}" ${q.mode==="email"?'type="email"':""} placeholder="${esc(q.ph||"")}" value="${esc(v||"")}" autocomplete="${{cel:"tel",email:"email"}[q.id]||(q.id==="nome"?"name":"off")}"><div class="err" id="e_${q.id}"></div></div>`;
+ case"area":return `<div class="q">${head(q)}<textarea id="f_${q.id}" data-t="${q.id}">${esc(v||"")}</textarea></div>`;
+ case"place":return `<div class="q">${head(q)}<div class="two"><select id="f_uf" data-t="uf" aria-label="Estado"><option value="">Estado</option>${UF.map(u=>`<option ${a.uf===u?"selected":""}>${u}</option>`).join("")}</select><input id="f_cidade" data-t="cidade" placeholder="Cidade" value="${esc(a.cidade||"")}" aria-label="Cidade"></div>${morador(a)?`<div style="margin-top:8px"><input id="f_bairro" data-t="bairro" placeholder="Bairro ou zona rural" value="${esc(a.bairro||"")}" aria-label="Bairro"></div>`:""}</div>`;
+ case"single":return `<div class="q">${head(q)}${chips(q.id,q.opts,v,0)}</div>`;
+ case"multi":{let o=q.opts==="MARCAS"?(S.order||(S.order=shuffle(MARCAS))).concat("Não lembro de nenhuma"):q.opts;return `<div class="q">${head(q)}${chips(q.id,o,v,1)}</div>`}
+ case"scale":return `<div class="q">${head(q)}${scale(q.id,v,"")}<div class="ends"><span>0 = péssimo</span><span>10 = excelente</span></div></div>`;
+ case"grid":return `<div class="q">${head({...q,req:0})}<div class="grid">${q.items.map(it=>`<div class="row"><div class="qt">${esc(it)}</div>${scale(key(q.id,it),a[key(q.id,it)],q.nu?"Não sei":"")}</div>`).join("")}</div></div>`;
+ case"fx":return `<div class="q">${head({...q,req:0})}<div class="grid">${q.items.map(it=>`<div class="row"><div class="qt">${esc(it)}</div>${chips(key(q.id,it),FX,a[key(q.id,it)],0)}</div>`).join("")}</div></div>`;
+ case"areas":return (a.areas||[]).map(ar=>`<h3>${esc(ar)}</h3><div class="grid">${COM.concat(AREAS[ar]).map(it=>`<div class="row"><div class="qt">${esc(it)}</div>${scale(key("sat",ar,it),a[key("sat",ar,it)],"Não usei")}</div>`).join("")}</div><div class="q"><div class="qt">Observações sobre ${ar==="Área pública"?"a":"o"} ${esc(ar)} <span class="opt">(opcional)</span></div><textarea id="f_obs_${ar.replace(/\W/g,"")}" data-t="${esc(key("obs",ar))}">${esc(a[key("obs",ar)]||"")}</textarea></div>`).join("");
+ case"shows":return NOITES.map(([n,arts])=>`<h3>${esc(n)}</h3><div class="grid">${arts.map(ar=>{const k=key("show",ar),sv=a[k],ok=sv!==undefined&&sv!=="Não vi";return `<div class="row"><div class="qt">${esc(ar)}</div>${scale(k,sv,"Não vi")}${ok?`<div class="want">${chips(key("quero",ar),["Quero em 2027"],a[key("quero",ar)]||[],1)}</div>`:""}</div>`}).join("")}</div>`).join("");
+ }
+}
+function render(){
+ const L=steps();
+ if(S.done){renderDone();return}
+ if(S.i<0){M.innerHTML=`<h2>Sua opinião faz a festa</h2><p class="intro">Conte como foi o São João de Patos 2026 e ajude a planejar 2027. São perguntas rápidas, de tocar, e leva cerca de 10 minutos.</p><p class="intro">Dá para responder uma vez por celular.</p>`;$("next").textContent="Começar";$("back").style.display="none";$("pb").style.width="0";$("st").textContent="";return}
+ if(S.i>=L.length)S.i=L.length-1;
+ const st=L[S.i];
+ M.innerHTML=`<h2>${esc(st.t)}</h2>${st.intro?`<p class="intro">${esc(st.intro)}</p>`:""}`+st.qs.filter(qvis).map(renderQ).join("")+`<div class="err" id="stepErr"></div>`;
+ $("back").style.display="";
+ $("next").textContent=S.i===L.length-1?"Enviar respostas":"Continuar";
+ $("pb").style.width=Math.round((S.i+1)/L.length*100)+"%";
+ $("st").textContent=`Etapa ${S.i+1} de ${L.length}`;
+ h?.snapshot(()=>S);
+}
+function validate(){
+ const st=steps()[S.i],a=S.a;let bad=null;
+ for(const q of st.qs.filter(qvis)){
+  let e="";
+  if(q.type==="lgpd"&&!a.lgpd)e="Para participar, marque a autorização.";
+  else if(q.check==="cpf"&&a.cpf&&!cpfOk(a.cpf))e="CPF inválido. Confira os números ou deixe em branco.";
+  else if(q.check==="cel"&&!celOk(a.cel))e="Informe o celular com DDD (10 ou 11 números).";
+  else if(q.check==="email"&&a.email&&!emailOk(a.email))e="E-mail inválido.";
+  else if(q.req&&["single","multi","scale"].includes(q.type)&&(a[q.id]===undefined||a[q.id]===""||(Array.isArray(a[q.id])&&!a[q.id].length)))e="Responda esta pergunta.";
+  if(q.check){const el=$("e_"+q.id);if(el)el.textContent=e}
+  if(e&&!bad)bad={q,e};
+ }
+ if(bad){const el=bad.q.check?$("f_"+bad.q.id):M.querySelector(`[data-q="${CSS.escape(bad.q.id)}"]`)||$("lgpd");$("stepErr").textContent=bad.q.check||bad.q.type==="lgpd"?bad.e:"Falta responder: “"+(bad.q.t||"")+"”";el?.scrollIntoView({block:"center",behavior:"smooth"});el?.focus?.({preventScroll:true});return false}
+ return true;
+}
+async function submit(){
+ const btn=$("next");btn.disabled=true;btn.textContent="Enviando…";
+ const a=S.a,cel=a.cel.replace(/\D/g,""),cpf=(a.cpf||"").replace(/\D/g,"");
+ const L=steps(),seen=new Set();L.forEach(st=>st.qs.forEach(q=>{if(qvis(q))seen.add(q.id)}));
+ const data={};for(const k in a){const base=k.split("|")[0];if(seen.has(base)||["sat","obs","show","quero","festa","gastos","cidade_av"].includes(base)||["cidade","bairro"].includes(k))data[k]=a[k]}
+ for(const k in data)if(data[k]===""||data[k]===undefined||(Array.isArray(data[k])&&!data[k].length))delete data[k];
+ data.cel=cel;if(cpf)data.cpf=cpf;data.enviadoEm=new Date().toLocaleString("sv-SE",{timeZone:"America/Fortaleza"});data.versao="v1";
+ let status="teste";
+ if(ENDPOINT){try{const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});status=(await r.json()).status||"erro";if(!["ok","dup","dupcpf"].includes(status))status="erro"}catch(e){status="erro"}
+  if(status==="erro"){btn.disabled=false;btn.textContent="Enviar de novo";$("stepErr").textContent="Não conseguimos enviar. Verifique a internet e toque em “Enviar de novo”.";return}S.done={status,data};btn.disabled=false;render();scrollTo(0,0);return}
+ let db=null;try{db=await Promise.race([self.claude?.use?.("db"),new Promise(r=>setTimeout(()=>r(null),8000))])}catch{}
+ if(db){try{
+  const d=db.doc("respostas/"+cel),has=async x=>{try{return (await x.get()).exists}catch{return false}};
+  if(await has(d)){status="dup"}else{
+   if(cpf&&await has(db.doc("cpfs/"+cpf)))status="dupcpf";
+   if(status==="teste"){await d.set(data);if(cpf)await db.doc("cpfs/"+cpf).set({cel});status="ok"}
+  }}catch(e){status="erro";data._erro=String(e&&e.message||e)}}
+ if(status==="erro"){btn.disabled=false;btn.textContent="Enviar de novo";$("stepErr").textContent="Não conseguimos enviar. Verifique a internet e toque em “Enviar de novo”.";return}
+ S.done={status,data};btn.disabled=false;render();scrollTo(0,0);
+}
+function renderDone(){
+ const {status,data}=S.done;
+ const msg={ok:["Obrigado!","Sua resposta foi registrada. A gente se vê no São João de Patos 2027!"],dup:["Este celular já respondeu","Só vale uma resposta por número. Obrigado por participar!"],dupcpf:["Este CPF já respondeu","Só vale uma resposta por pessoa. Obrigado por participar!"],erro:["Não conseguimos enviar","Tente de novo em instantes."],teste:["Obrigado!","Versão de teste: nesta visualização a resposta não foi gravada."]}[status];
+ M.innerHTML=`<div class="done"><h2>${esc(msg[0])}</h2><p class="intro">${esc(msg[1])}</p></div><details><summary>Ver respostas enviadas (teste)</summary><button type="button" class="c" id="copy" style="margin:10px 0">Copiar</button><pre id="json"></pre></details><p style="text-align:center"><button type="button" class="c" id="again">Responder de novo (teste)</button></p>`;
+ $("json").textContent=JSON.stringify(data,null,2);
+ $("copy").onclick=()=>navigator.clipboard?.writeText($("json").textContent).then(()=>$("copy").textContent="Copiado",()=>{});
+ $("again").onclick=()=>{S={i:-1,a:{},done:null,order:null};render()};
+ document.querySelector(".nav").style.display="none";$("pb").style.width="100%";$("st").textContent="Concluído";
+ h?.snapshot(()=>S);
+}
+M.addEventListener("click",e=>{
+ const b=e.target.closest("button.c[data-q]");if(!b)return;
+ const id=b.dataset.q,v=b.dataset.v,a=S.a;
+ if(b.dataset.m==="1"){
+  let arr=(a[id]||[]).slice();const q=steps()[S.i].qs.find(x=>x.id===id);
+  if(arr.includes(v))arr=arr.filter(x=>x!==v);
+  else{if(NONE.includes(v))arr=[v];else{arr=arr.filter(x=>!NONE.includes(x));if(q?.max&&arr.length>=q.max){$("stepErr").textContent="Escolha no máximo "+q.max+".";return}arr.push(v)}}
+  a[id]=arr;
+ }else a[id]=a[id]===v?undefined:v;
+ const y=scrollY;render();scrollTo(0,y);
+});
+M.addEventListener("input",e=>{const t=e.target;if(t.id==="lgpd"){S.a.lgpd=t.checked;h?.snapshot(()=>S);return}const k=t.dataset.t;if(!k)return;
+ if(k==="cel"){let d=t.value.replace(/\D/g,"").slice(0,11);t.value=d.length>2?`(${d.slice(0,2)}) ${d.length>10?d.slice(2,7)+"-"+d.slice(7):d.slice(2,6)+(d.length>6?"-"+d.slice(6):"")}`:d}
+ if(k==="cpf"){let d=t.value.replace(/\D/g,"").slice(0,11);t.value=d.replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})(\d{1,2})$/,"$1-$2")}
+ S.a[k]=t.value;h?.snapshot(()=>S)});
+M.addEventListener("change",e=>{if(e.target.dataset.t==="uf"||e.target.dataset.t==="cidade"){S.a[e.target.dataset.t]=e.target.value;const y=scrollY;render();scrollTo(0,y)}});
+$("next").onclick=()=>{if(S.i<0){S.i=0;render();scrollTo(0,0);return}if(!validate())return;const L=steps();if(S.i>=L.length-1){submit();return}S.i++;render();scrollTo(0,0)};
+$("back").onclick=()=>{if(S.i>=0){S.i--;render();scrollTo(0,0)}};
+// bandeirinhas
+const cols=["#e8590c","#f6c026","#2f9e44","#e03131","#ffffff","#1c7ed6"];let f='<path d="M0 6 Q360 30 720 6" stroke="#fff" stroke-opacity=".6" fill="none"/>';for(let i=0;i<24;i++){const x=i*30+3,y=6+24*Math.sin(Math.PI*(x+12)/720)*0.9;f+=`<path d="M${x} ${y} h24 v22 l-12 -8 l-12 8z" fill="${cols[i%6]}"/>`}$("flags").innerHTML=f;
+const start=d=>{if(d&&d.a){S=d;S.done&&(S.done=S.done)};render()};
+h?.ready?h.ready(start):start(h?.data??null);
+}
+</script>
+</body>
+</html>
